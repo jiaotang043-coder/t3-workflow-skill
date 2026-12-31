@@ -1,0 +1,11 @@
+# Runtime & private state
+data/
+Tasks/
+.tribody/
+.env
+.env.*
+*.log
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
